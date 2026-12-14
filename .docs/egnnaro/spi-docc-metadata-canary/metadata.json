@@ -1,0 +1,11 @@
+{
+  "apiBaseURL": "https://swiftpackageindex.com",
+  "apiToken": "SPI_CANARY_NO_TOKEN",
+  "buildId": "00000000-0000-0000-0000-000000000000",
+  "docArchives": [],
+  "sourcePath": "SPI_CANARY_NONEXISTENT_DIR_20261214",
+  "targetFolder": {
+    "bucket": "spi-docs-canary-invalid",
+    "path": "egnnaro/spi-docc-metadata-canary/metadata-probe"
+  }
+}
